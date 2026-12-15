@@ -1,4 +1,4 @@
-# Clinic Inventory Web App
+# Clinic Inventory Web App (https://pharmacyusers.pythonanywhere.com/)
 A ready‑to‑use Clinic Inventory Management System built with Flask, HTML, and MySQL.  
 This project demonstrates role‑based access, audit logging, and inventory tracking in a clean, examiner‑friendly structure.
 
